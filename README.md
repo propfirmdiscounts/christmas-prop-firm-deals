@@ -2,7 +2,7 @@
 
 Explore Christmas prop firm deals and discount codes from 25 proprietary trading firms, with 53 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of November 2026, the biggest verified Christmas discount codes in the 2025 season are 60% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, 50% OFF with code PFD at Blue Guardian, and 40% OFF with code PFD at FundingTraders.
+As of November 2026, the biggest verified Christmas discount codes in the 2025 season are 60% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, 50% OFF with code PFD at Atlas Funded, 50% OFF with code PFD at Blue Guardian, and 50% OFF with code CSV at Goat Funded Trader.
 
 **The Christmas 2026 season is coming soon.** The last season that ran was 2025: 51 deals from 25 firms, published 2025-12-01 to 2025-12-30. Discount codes are not seasonal — every one below works today — and new 2026 Christmas deals appear here as they are published, so check back for the lineup.
 
@@ -12,12 +12,12 @@ As of November 2026, the biggest verified Christmas discount codes in the 2025 s
 |---|---|---|---|---|---|---|---|
 | 1 | FundingTraders | PFD | 40% | Christmas Deal: 40% OFF + 1-on-1 CEO Call (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/funding-traders-christmas-40-off-mentorship/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
 | 2 | Earn2Trade | PFD | 60% | Christmas Offer: 60% OFF First 2 Months on TCP Accounts (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-christmas-offer-60-off-tcp/) | Ended | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
-| 3 | Atlas Funded | PFD | 50% | All evaluations half price for Christmas | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-all-evaluations-christmas/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
+| 3 | Goat Funded Trader | CSV | 50% | Christmas Offer: 50% OFF Sitewide Entry Fees (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-promotion/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
 | 4 | QT Funded | PFDDEAL | 50% | Christmas Offer: 50% OFF All Evaluations + BOGO | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-christmas-50-off-bogo/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
-| 5 | AquaFunded | PFD | 35% | Christmas Sale: 50% Off Instant Accounts and 40% Off All Models | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-sale-50-off-instant-accounts/) | Ended | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
-| 6 | Blue Guardian | PFD | 50% | Christmas Offer: 50% OFF Accounts and 30% OFF 2-Step Models (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-offer-50-percent-off/) | Ended | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
-| 7 | Blue Guardian Futures | PFD | 60% | Christmas Offer: 60% OFF All Challenges (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-christmas-60-off/) | Ended | [Blue Guardian Futures Page](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/) |
-| 8 | Goat Funded Trader | CSV | 35% | Christmas Offer: 50% OFF Sitewide Entry Fees | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-promotion/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
+| 5 | Atlas Funded | PFD | 50% | All evaluations half price for Christmas (code PFD) | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-all-evaluations-christmas/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
+| 6 | AquaFunded | PFD | 35% | Christmas Sale: 50% Off Instant Accounts and 40% Off All Models | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-sale-50-off-instant-accounts/) | Ended | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
+| 7 | Blue Guardian | PFD | 50% | Christmas Offer: 50% OFF Accounts and 30% OFF 2-Step Models (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-offer-50-percent-off/) | Ended | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
+| 8 | Blue Guardian Futures | PFD | 60% | Christmas Offer: 60% OFF All Challenges (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-christmas-60-off/) | Ended | [Blue Guardian Futures Page](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/) |
 | 9 | Forexive | WHCTXQHRIG | 30% | Christmas Offer: 45% OFF Challenge Pricing + 150% Refund | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-45-off-refund/) | Ended | [Forexive Page](https://propfirmdiscount.com/prop-firm/forexive/) |
 | 10 | PipFarm | PFDC | 30% | Christmas Flash Deal: 60% OFF Challenge Pricing + Free Power-Up | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-flash-deal-60-off/) | Ended | [PipFarm Page](https://propfirmdiscount.com/prop-firm/pipfarm/) |
 
@@ -63,13 +63,13 @@ Total deals tracked: **53**
 |---|---|---|---|---|---|---|
 | 2025-12-30 | Equity Edge | Equity Edge: Holiday Promotion: $100K Instant Funded Account for $64 | Only $64 | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-holiday-promotion-100k-instant-funded/) |
 | 2025-12-29 | Forex Funds Flow | Forex Funds Flow: Christmas Flash Offer: 23% OFF All Models | 23% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/forex-funds-flow/forex-funds-flow-christmas-flash-offer-23-off/) |
-| 2025-12-28 | Atlas Funded | Atlas Funded: All evaluations half price for Christmas | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-all-evaluations-christmas/) |
+| 2025-12-28 | Atlas Funded | Atlas Funded: All evaluations half price for Christmas (code PFD) | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-all-evaluations-christmas/) |
 | 2025-12-27 | Dominion Funding | Dominion Funding: Christmas Offer: 30% OFF All Accounts & Temporary Sizes | 30% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-offer-30-off/) |
 | 2025-12-26 | Finotive Funding | Finotive Funding: Christmas Offer: 40% OFF All Accounts | 40% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-promotion-40-off/) |
 | 2025-12-25 | QT Funded | QT Funded: Christmas Offer: 50% OFF All Evaluations + BOGO | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-christmas-50-off-bogo/) |
 | 2025-12-25 | Super Funded | Super Funded: Christmas Offer: 35% OFF All Evaluation Accounts | 35% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/super-funded/super-funded-christmas-promotion-35-off/) |
 | 2025-12-25 | Funding Your Trades | Funding Your Trades: Christmas Offer: 45% OFF + Buy 1 Get 3 Accounts | 45% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-buy-1-get-3/) |
-| 2025-12-25 | Goat Funded Trader | Goat Funded Trader: Christmas Offer: 50% OFF Sitewide Entry Fees | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-promotion/) |
+| 2025-12-25 | Goat Funded Trader | Goat Funded Trader: Christmas Offer: 50% OFF Sitewide Entry Fees (code CSV) | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-promotion/) |
 | 2025-12-24 | PipFarm | PipFarm: Christmas Flash Deal: 60% OFF Challenge Pricing + Free Power-Up | 60% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-flash-deal-60-off/) |
 | 2025-12-23 | QT Funded | QT Funded: Christmas Deal: 50% Off All Accounts + Free Account on Pass | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-christmas-deal-50-off/) |
 | 2025-12-22 | FundedNext Futures | FundedNext Futures: Christmas Offer: 100K Legacy Challenge for $149.99 | 40% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext-futures/fundednext-futures-christmas-100k-legacy-offer/) |
@@ -105,7 +105,7 @@ Total deals tracked: **53**
 | 2025-12-08 | Forexive | Forexive: Christmas Flash Sale: 50% OFF All Evaluation Accounts | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-flash-sale-50-off-evaluations/) |
 | 2025-12-08 | Funding Your Trades | Funding Your Trades: Christmas Deal: Up to 35% OFF + Mystery Box | 35% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-35-off-mystery-box/) |
 | 2025-12-08 | For Traders | For Traders: Christmas Deal: 25% OFF All Trading Accounts | 25% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/fortraders/fortraders-christmas-25-off/) |
-| 2025-12-08 | Goat Funded Trader | Goat Funded Trader: Christmas Offer: 35% OFF + BOGO (Same Size) | 35% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-35-off-bogo/) |
+| 2025-12-08 | Goat Funded Trader | Goat Funded Trader: Christmas Offer: 35% OFF + BOGO (Same Size) (code CSV) | 35% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-35-off-bogo/) |
 | 2025-12-08 | FXIFY | FXIFY: Christmas Deal: 25% OFF All Accounts + 2 Free Addons | 25% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-25-off-free-addons/) |
 | 2025-12-05 | Forexive | Forexive: Christmas Advent Calendar: 40% OFF All Evaluations | 40% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-advent-calendar-40-off/) |
 | 2025-12-05 | PipFarm | PipFarm: Holiday Promo: 40% OFF Any Challenge + Free Power-Up | 40% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-40-off-free-power-up/) |
@@ -117,7 +117,7 @@ Total deals tracked: **53**
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
-| 2024-12-25 | Atlas Funded | Atlas Funded: 60% Off All Evaluations This Christmas | 60% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-60-off-evaluations-christmas/) |
+| 2024-12-25 | Atlas Funded | Atlas Funded: 60% Off All Evaluations This Christmas (code PFD) | 60% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-60-off-evaluations-christmas/) |
 
 ### 2023 Christmas Deals (1 deal)
 
