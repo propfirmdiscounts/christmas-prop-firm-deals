@@ -623,7 +623,7 @@
     "deal_id": 10320,
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
-    "title": "12 Days of Christmas: 30% OFF + Free Challenge",
+    "title": "12 Days of Christmas: 30% OFF + Free Challenge (code PFD)",
     "event": "Christmas",
     "offer_type": "coupon",
     "scope": [
@@ -631,7 +631,7 @@
     ],
     "discount_value": "30%",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "date_published": "2025-12-12",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-of-christmas-30-off/",
