@@ -2,7 +2,7 @@
 
 Explore Christmas prop firm deals and discount codes from 25 proprietary trading firms, with 53 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of November 2026, the biggest verified Christmas discount codes in the 2025 season are 60% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, 50% OFF with code PFD at Blue Guardian, 50% OFF with code CSV at Goat Funded Trader, and 40% OFF with code PFD at FundingTraders.
+As of December 2026, the biggest verified Christmas discount codes in the 2025 season are 60% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, 50% OFF with code PFD at Blue Guardian, 50% OFF with code CSV at Goat Funded Trader, and 40% OFF with code PFD at FundingTraders.
 
 **The Christmas 2026 season is coming soon.** The last season that ran was 2025: 51 deals from 25 firms, published 2025-12-01 to 2025-12-30. Discount codes are not seasonal — every one below works today — and new 2026 Christmas deals appear here as they are published, so check back for the lineup.
 
