@@ -191,33 +191,13 @@
     ],
     "discount_value": "50%",
     "standing_code": "CSV",
-    "standing_discount": "50%",
+    "standing_discount": "35%",
     "date_published": "2025-12-25",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-promotion/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/goat-funded-trader/",
     "last_verified": "2025-12-25",
     "activation_link": "https://propfirmdiscount.com/go/goatfunded"
-  },
-  {
-    "deal_id": 10459,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Christmas Flash Deal: 60% OFF Challenge Pricing + Free Power-Up",
-    "event": "Christmas",
-    "offer_type": "coupon",
-    "scope": [
-      "All Challenges"
-    ],
-    "discount_value": "60%",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-12-24",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-flash-deal-60-off/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-12-24",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
   },
   {
     "deal_id": 10442,
@@ -258,26 +238,6 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundednext-futures/",
     "last_verified": "2025-12-22",
     "activation_link": "https://propfirmdiscount.com/go/fundednextfutures"
-  },
-  {
-    "deal_id": 10430,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Christmas Sale: 50% OFF Entry Fees + 50% Extra Balance",
-    "event": "Christmas",
-    "offer_type": "coupon",
-    "scope": [
-      "All Challenge Types"
-    ],
-    "discount_value": "50%",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-12-22",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-50-percent-off-50-percent-extra-balance/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-12-22",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
   },
   {
     "deal_id": 10429,
@@ -911,7 +871,7 @@
     ],
     "discount_value": "35%",
     "standing_code": "CSV",
-    "standing_discount": "50%",
+    "standing_discount": "35%",
     "date_published": "2025-12-08",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-35-off-bogo/",
@@ -958,26 +918,6 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/forexive/",
     "last_verified": "2025-12-05",
     "activation_link": "https://propfirmdiscount.com/go/forexive"
-  },
-  {
-    "deal_id": 10143,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Holiday Promo: 40% OFF Any Challenge + Free Power-Up",
-    "event": "Christmas",
-    "offer_type": "coupon",
-    "scope": [
-      "All Challenge Models."
-    ],
-    "discount_value": "40%",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-12-05",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-40-off-free-power-up/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-12-05",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
   },
   {
     "deal_id": 10282,
