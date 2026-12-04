@@ -18,8 +18,8 @@ As of December 2026, the biggest verified Christmas discount codes in the 2025 s
 | 6 | AquaFunded | PFD | 35% | Christmas Sale: 50% Off Instant Accounts and 40% Off All Models | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-sale-50-off-instant-accounts/) | Ended | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
 | 7 | Blue Guardian Futures | PFD | 60% | Christmas Offer: 60% OFF All Challenges (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-christmas-60-off/) | Ended | [Blue Guardian Futures Page](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/) |
 | 8 | Goat Funded Trader | CSV | 50% | Christmas Offer: 50% OFF Sitewide Entry Fees (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-promotion/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
-| 9 | Forexive | WHCTXQHRIG | 30% | Christmas Offer: 45% OFF Challenge Pricing + 150% Refund | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-45-off-refund/) | Ended | [Forexive Page](https://propfirmdiscount.com/prop-firm/forexive/) |
-| 10 | Super Funded | CHUN | 30% | Christmas Offer: 35% OFF All Evaluation Accounts | [View Deal](https://propfirmdiscount.com/deals/super-funded/super-funded-christmas-promotion-35-off/) | Ended | [Super Funded Page](https://propfirmdiscount.com/prop-firm/super-funded/) |
+| 9 | Blue Guardian | PFD | 50% | Christmas Offer: 50% OFF Accounts and 30% OFF 2-Step Models (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-offer-50-percent-off/) | Ended | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
+| 10 | Forexive | WHCTXQHRIG | 30% | Christmas Offer: 45% OFF Challenge Pricing + 150% Refund | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-45-off-refund/) | Ended | [Forexive Page](https://propfirmdiscount.com/prop-firm/forexive/) |
 
 The latest recorded Christmas-tagged promotion is Bullwaves Prime offering 30% Off All Accounts in the Christmas Sale, published on December 1, 2026. Offer ends: Limited time.
 
@@ -30,7 +30,7 @@ The latest recorded Christmas-tagged promotion is Bullwaves Prime offering 30% O
 - Firms with a code in the 2025 season: 24
 - Newest deal: 2026-12-01
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 147 (51 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 149 (51 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
