@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13780,
+    "prop_firm": "Top One Futures",
+    "prop_firm_slug": "top-one-futures",
+    "title": "Buy 5 Ignite Accounts, Get 1 Free (code PFD)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Ignite, Elite Daily, Elite Access, Instant Funding - 12 Days Of Christmas Promo 2 And The December Promo"
+    ],
+    "discount_value": "50%",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-12-09",
+    "date_exp": "2026-12-11",
+    "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/top-one-futures/",
+    "last_verified": "2026-12-09",
+    "activation_link": "https://propfirmdiscount.com/go/toponefutures"
+  },
+  {
     "deal_id": 13635,
     "prop_firm": "Finotive Funding",
     "prop_firm_slug": "finotive-funding",
@@ -691,7 +711,7 @@
     ],
     "discount_value": "60%",
     "standing_code": "PFD",
-    "standing_discount": "35%",
+    "standing_discount": "40%",
     "date_published": "2025-12-11",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-christmas-60-off/",
