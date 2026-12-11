@@ -1,6 +1,6 @@
 # Christmas Prop Firm Deals & Discount Codes (2026)
 
-Explore Christmas prop firm deals and discount codes from 25 proprietary trading firms, with 53 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore Christmas prop firm deals and discount codes from 25 proprietary trading firms, with 54 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
 As of December 2026, the biggest verified Christmas discount codes in the 2026 season are 50% OFF with code PFD at Top One Futures.
 
@@ -11,17 +11,18 @@ As of December 2026, the biggest verified Christmas discount codes in the 2026 s
 | 1 | Finotive Funding | PFDC | 65% | 65% Off Every Account Type This Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/) | 2026-12-23 17:59 | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
 | 2 | Top One Futures | PFD | 50% | Buy 5 Ignite Accounts, Get 1 Free (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/) | 2026-12-11 | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
 | 3 | Bullwaves Prime | PFD | 10% | 30% Off All Accounts in the Christmas Sale | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) | Limited time | [Bullwaves Prime Page](https://propfirmdiscount.com/prop-firm/bullwaves/) |
+| 4 | FXIFY | FXIFY2WRIVW | 10% | FXIFY: 30% Off Programs This Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) | 2026-12-27 | [FXIFY Page](https://propfirmdiscount.com/prop-firm/fxify/) |
 
-The latest recorded Christmas-tagged promotion is Top One Futures offering Buy 5 Ignite Accounts, Get 1 Free (code PFD), published on December 9, 2026. Offer ends: 2026-12-11.
+The latest recorded Christmas-tagged promotion is FXIFY offering 30% Off Programs This Christmas, published on December 10, 2026. Offer ends: 2026-12-27.
 
 - Event: Christmas
-- Christmas deals in this dataset: 53
+- Christmas deals in this dataset: 54
 - Firms represented: 25
-- Deals published in 2026: 3
-- Firms with a code in the 2026 season: 3
-- Newest deal: 2026-12-09
+- Deals published in 2026: 4
+- Firms with a code in the 2026 season: 4
+- Newest deal: 2026-12-10
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 154 (53 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 155 (54 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -32,7 +33,7 @@ This repository includes Christmas-tagged deals from firms with a verified stand
 
 **What is the newest Christmas prop firm deal?**
 
-**Buy 5 Ignite Accounts, Get 1 Free (code PFD)** from Top One Futures — published 2026-12-09. Offer: 50% off. Offer ends: 2026-12-11.
+**FXIFY: 30% Off Programs This Christmas** from FXIFY — published 2026-12-10. Offer: 30% off. Offer ends: 2026-12-27.
 
 **Do these firms have discount codes?**
 
@@ -40,18 +41,19 @@ Yes. Every one of the 25 firms listed here carries a verified discount code that
 
 **How much is off?**
 
-The newest deal is 50% off. Standing discount codes among these firms run 65% off, and every deal in the history below states its own figure.
+The newest deal is 30% off. Standing discount codes among these firms run 65% off, and every deal in the history below states its own figure.
 
 ---
 
 ## Christmas Prop Firm Deal History
 
-Total deals tracked: **53**
+Total deals tracked: **54**
 
-### 2026 Christmas Deals (3 deals)
+### 2026 Christmas Deals (4 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | FXIFY | FXIFY: 30% Off Programs This Christmas | 30% off | 2026-12-27 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) |
 | 2026-12-09 | Top One Futures | Top One Futures: Buy 5 Ignite Accounts, Get 1 Free (code PFD) | 50% off | 2026-12-11 | Christmas | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/) |
 | 2026-12-07 | Finotive Funding | Finotive Funding: 65% Off Every Account Type This Christmas | 65% off | 2026-12-23 17:59 | Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/) |
 | 2026-12-01 | Bullwaves Prime | Bullwaves Prime: 30% Off All Accounts in the Christmas Sale | 30% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) |

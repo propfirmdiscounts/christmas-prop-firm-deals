@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13782,
+    "prop_firm": "FXIFY",
+    "prop_firm_slug": "fxify",
+    "title": "FXIFY: 30% Off Programs This Christmas",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "All Programs - Instant Funding Lite Excluded"
+    ],
+    "discount_value": "30%",
+    "standing_code": "FXIFY2WRIVW",
+    "standing_discount": "10%",
+    "date_published": "2026-12-10",
+    "date_exp": "2026-12-27",
+    "post_url": "https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fxify/",
+    "last_verified": "2026-12-10",
+    "activation_link": "https://propfirmdiscount.com/go/fxify"
+  },
+  {
     "deal_id": 13780,
     "prop_firm": "Top One Futures",
     "prop_firm_slug": "top-one-futures",
