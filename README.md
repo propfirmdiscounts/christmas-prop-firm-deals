@@ -1,6 +1,6 @@
 # Christmas Prop Firm Deals & Discount Codes (2026)
 
-Explore Christmas prop firm deals and discount codes from 27 proprietary trading firms, with 56 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore Christmas prop firm deals and discount codes from 27 proprietary trading firms, with 58 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
 As of December 2026, the biggest verified Christmas discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, and 50% OFF with code PFD at Top One Futures.
 
@@ -11,20 +11,21 @@ As of December 2026, the biggest verified Christmas discount codes in the 2026 s
 | 1 | Phidias Propfirm | PFD | 80% | Snowball Pricing, Pay Once (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/) | 2026-12-23 17:00 | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
 | 2 | Finotive Funding | PFDC | 65% | 65% Off Every Account Type This Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/) | 2026-12-23 17:59 | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
 | 3 | Top One Futures | PFD | 50% | Buy 5 Ignite Accounts, Get 1 Free (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/) | 2026-12-11 (ended) | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
-| 4 | Instant Funding | PFD | 20% | Festive Offer 09: Split Add-On Free | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/) | 2026-12-12 04:00 (ended) | [Instant Funding Page](https://propfirmdiscount.com/prop-firm/instant-funding/) |
-| 5 | Bullwaves Prime | PFD | 10% | 30% Off All Accounts in the Christmas Sale | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) | Limited time | [Bullwaves Prime Page](https://propfirmdiscount.com/prop-firm/bullwaves/) |
-| 6 | FXIFY | FXIFY2WRIVW | 10% | FXIFY: 30% Off Programs This Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) | 2026-12-27 | [FXIFY Page](https://propfirmdiscount.com/prop-firm/fxify/) |
+| 4 | Forexive | WHCTXQHRIG | 30% | Christmas Offer Open | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/) | Limited time | [Forexive Page](https://propfirmdiscount.com/prop-firm/forexive/) |
+| 5 | Instant Funding | PFD | 20% | Festive Offer No. 10 | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) | 2026-12-13 | [Instant Funding Page](https://propfirmdiscount.com/prop-firm/instant-funding/) |
+| 6 | Bullwaves Prime | PFD | 10% | 30% Off All Accounts in the Christmas Sale | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) | Limited time | [Bullwaves Prime Page](https://propfirmdiscount.com/prop-firm/bullwaves/) |
+| 7 | FXIFY | FXIFY2WRIVW | 10% | FXIFY: 30% Off Programs This Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) | 2026-12-27 | [FXIFY Page](https://propfirmdiscount.com/prop-firm/fxify/) |
 
-The latest recorded Christmas-tagged promotion is Phidias Propfirm offering Snowball Pricing, Pay Once (code PFD), published on December 11, 2026. Offer ends: 2026-12-23 17:00.
+The latest recorded Christmas-tagged promotion is Forexive offering Christmas Offer Open, published on December 12, 2026. Offer ends: Limited time.
 
 - Event: Christmas
-- Christmas deals in this dataset: 56
+- Christmas deals in this dataset: 58
 - Firms represented: 27
-- Deals published in 2026: 6
-- Firms with a code in the 2026 season: 6
-- Newest deal: 2026-12-11
+- Deals published in 2026: 8
+- Firms with a code in the 2026 season: 7
+- Newest deal: 2026-12-12
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 158 (56 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 160 (58 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -35,7 +36,7 @@ This repository includes Christmas-tagged deals from firms with a verified stand
 
 **What is the newest Christmas prop firm deal?**
 
-**Snowball Pricing, Pay Once (code PFD)** from Phidias Propfirm — published 2026-12-11. Offer: 80% off. Offer ends: 2026-12-23 17:00.
+**Christmas Offer Open** from Forexive — published 2026-12-12. Offer: 20% off. Offer ends: Limited time.
 
 **Do these firms have discount codes?**
 
@@ -43,18 +44,20 @@ Yes. Every one of the 27 firms listed here carries a verified discount code that
 
 **How much is off?**
 
-The newest deal is 80% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
+The newest deal is 20% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
 
 ---
 
 ## Christmas Prop Firm Deal History
 
-Total deals tracked: **56**
+Total deals tracked: **58**
 
-### 2026 Christmas Deals (6 deals)
+### 2026 Christmas Deals (8 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Forexive | Forexive: Christmas Offer Open | 20% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/) |
+| 2026-12-12 | Instant Funding | Instant Funding: Festive Offer No. 10 | 35% off | 2026-12-13 | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) |
 | 2026-12-11 | Phidias Propfirm | Phidias Propfirm: Snowball Pricing, Pay Once (code PFD) | 80% off | 2026-12-23 17:00 | Christmas | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/) |
 | 2026-12-11 | Instant Funding | Instant Funding: Festive Offer 09: Split Add-On Free | 30% off | 2026-12-12 04:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/) |
 | 2026-12-10 | FXIFY | FXIFY: 30% Off Programs This Christmas | 30% off | 2026-12-27 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) |
