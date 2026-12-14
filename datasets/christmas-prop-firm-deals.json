@@ -1,5 +1,145 @@
 [
   {
+    "deal_id": 13851,
+    "prop_firm": "FundingTraders",
+    "prop_firm_slug": "fundingtraders",
+    "title": "Green Monday Window Five Bundle (code PFD)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Every Challenge; 100% Profit Split, 200% Refund Rate, 300% Cashback In Ft Points"
+    ],
+    "discount_value": "50%",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-12-14",
+    "date_exp": "2026-12-15",
+    "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundingtraders/",
+    "last_verified": "2026-12-14",
+    "activation_link": "https://propfirmdiscount.com/go/fundingtraders"
+  },
+  {
+    "deal_id": 13847,
+    "prop_firm": "Goat Funded Trader",
+    "prop_firm_slug": "goat-funded-trader",
+    "title": "Christmas 50% Off Evaluation Challenges (code CSV)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "1-Step Challenge, 2-Step Challenge, Christmas"
+    ],
+    "discount_value": "50%",
+    "standing_code": "CSV",
+    "standing_discount": "50%",
+    "date_published": "2026-12-14",
+    "date_exp": "2026-12-27",
+    "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/goat-funded-trader/",
+    "last_verified": "2026-12-14",
+    "activation_link": "https://propfirmdiscount.com/go/goatfunded"
+  },
+  {
+    "deal_id": 13845,
+    "prop_firm": "TX3 Funding",
+    "prop_firm_slug": "tx3-funding",
+    "title": "TX3mas Day 1 Spotlight",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Every Account; Day 1 Spotlight 1 Phase Challenges"
+    ],
+    "discount_value": "35%",
+    "standing_code": "PFD1",
+    "standing_discount": "25%",
+    "date_published": "2026-12-14",
+    "date_exp": "2026-12-25",
+    "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/tx3-funding/",
+    "last_verified": "2026-12-14",
+    "activation_link": "https://propfirmdiscount.com/go/tx3funding"
+  },
+  {
+    "deal_id": 13843,
+    "prop_firm": "Funding Your Trades",
+    "prop_firm_slug": "funding-your-trades",
+    "title": "Pro Prime Trio At Christmas Pricing",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "$200K 2-Step Pro Prime Three-Account Bundle"
+    ],
+    "discount_value": "50%",
+    "standing_code": "PFD",
+    "standing_discount": "2%",
+    "date_published": "2026-12-14",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funding-your-trades/",
+    "last_verified": "2026-12-14",
+    "activation_link": "https://propfirmdiscount.com/go/fundingyourtrades"
+  },
+  {
+    "deal_id": 13839,
+    "prop_firm": "Trade The Pool",
+    "prop_firm_slug": "trade-the-pool",
+    "title": "Christmas Buying Power Upgrade",
+    "event": "Christmas",
+    "offer_type": "deal",
+    "scope": [
+      "$50K And $100K Accounts"
+    ],
+    "discount_value": null,
+    "standing_code": "WWS4GW",
+    "standing_discount": "10%",
+    "date_published": "2026-12-14",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/trade-the-pool/",
+    "last_verified": "2026-12-14",
+    "activation_link": "https://propfirmdiscount.com/go/tradethepool"
+  },
+  {
+    "deal_id": 13835,
+    "prop_firm": "Instant Funding",
+    "prop_firm_slug": "instant-funding",
+    "title": "Double PlusPoints, Festive Offer No. 12",
+    "event": "Christmas",
+    "offer_type": "deal",
+    "scope": [
+      "All Orders"
+    ],
+    "discount_value": null,
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "date_published": "2026-12-14",
+    "date_exp": "2026-12-15 04:00",
+    "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/instant-funding/",
+    "last_verified": "2026-12-14",
+    "activation_link": "https://propfirmdiscount.com/go/instantfunding"
+  },
+  {
+    "deal_id": 13833,
+    "prop_firm": "ThinkCapital",
+    "prop_firm_slug": "thinkcapital",
+    "title": "Christmas 30% Off, Free on Payout (code PFD)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Any Account"
+    ],
+    "discount_value": "30%",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-12-14",
+    "date_exp": "2026-12-30",
+    "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "last_verified": "2026-12-14",
+    "activation_link": "https://propfirmdiscount.com/go/thinkcapital"
+  },
+  {
     "deal_id": 13821,
     "prop_firm": "Forexive",
     "prop_firm_slug": "forexive",
@@ -33,7 +173,7 @@
     "standing_code": "PFD",
     "standing_discount": "20%",
     "date_published": "2026-12-12",
-    "date_exp": "2026-12-13",
+    "date_exp": "2026-12-13 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/instant-funding/",
     "last_verified": "2026-12-12",
@@ -153,7 +293,7 @@
     "standing_code": "PFD",
     "standing_discount": "10%",
     "date_published": "2026-12-01",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/bullwaves/",
     "last_verified": "2026-12-01",

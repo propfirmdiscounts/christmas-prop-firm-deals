@@ -1,8 +1,8 @@
 # Christmas Prop Firm Deals & Discount Codes (2026)
 
-Explore Christmas prop firm deals and discount codes from 27 proprietary trading firms, with 58 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore Christmas prop firm deals and discount codes from 29 proprietary trading firms, with 65 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of December 2026, the biggest verified Christmas discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, and 50% OFF with code PFD at Top One Futures.
+As of December 2026, the biggest verified Christmas discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 50% OFF with code PFD at FundingTraders, 50% OFF with code CSV at Goat Funded Trader, 50% OFF with code PFD at Top One Futures, and 30% OFF with code PFD at ThinkCapital.
 
 ## Prop Firms with the Highest Christmas Discounts 2026
 
@@ -10,22 +10,25 @@ As of December 2026, the biggest verified Christmas discount codes in the 2026 s
 |---|---|---|---|---|---|---|---|
 | 1 | Phidias Propfirm | PFD | 80% | Snowball Pricing, Pay Once (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/) | 2026-12-23 17:00 | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
 | 2 | Finotive Funding | PFDC | 65% | 65% Off Every Account Type This Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/) | 2026-12-23 17:59 | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
-| 3 | Top One Futures | PFD | 50% | Buy 5 Ignite Accounts, Get 1 Free (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/) | 2026-12-11 (ended) | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
-| 4 | Forexive | WHCTXQHRIG | 30% | Christmas Offer Open | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/) | Limited time | [Forexive Page](https://propfirmdiscount.com/prop-firm/forexive/) |
-| 5 | Instant Funding | PFD | 20% | Festive Offer No. 10 | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) | 2026-12-13 | [Instant Funding Page](https://propfirmdiscount.com/prop-firm/instant-funding/) |
-| 6 | Bullwaves Prime | PFD | 10% | 30% Off All Accounts in the Christmas Sale | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) | Limited time | [Bullwaves Prime Page](https://propfirmdiscount.com/prop-firm/bullwaves/) |
-| 7 | FXIFY | FXIFY2WRIVW | 10% | FXIFY: 30% Off Programs This Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) | 2026-12-27 | [FXIFY Page](https://propfirmdiscount.com/prop-firm/fxify/) |
+| 3 | FundingTraders | PFD | 50% | Green Monday Window Five Bundle (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/) | 2026-12-15 | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
+| 4 | Goat Funded Trader | CSV | 50% | Christmas 50% Off Evaluation Challenges (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/) | 2026-12-27 | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
+| 5 | ThinkCapital | PFD | 30% | Christmas 30% Off, Free on Payout (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/) | 2026-12-30 | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
+| 6 | Top One Futures | PFD | 50% | Buy 5 Ignite Accounts, Get 1 Free (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/) | 2026-12-11 (ended) | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
+| 7 | Forexive | WHCTXQHRIG | 30% | Christmas Offer Open | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/) | Limited time | [Forexive Page](https://propfirmdiscount.com/prop-firm/forexive/) |
+| 8 | TX3 Funding | PFD1 | 25% | TX3mas Day 1 Spotlight | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/) | 2026-12-25 | [TX3 Funding Page](https://propfirmdiscount.com/prop-firm/tx3-funding/) |
+| 9 | Instant Funding | PFD | 20% | Double PlusPoints, Festive Offer No. 12 | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/) | 2026-12-15 04:00 | [Instant Funding Page](https://propfirmdiscount.com/prop-firm/instant-funding/) |
+| 10 | Bullwaves Prime | PFD | 10% | 30% Off All Accounts in the Christmas Sale | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) | Ended | [Bullwaves Prime Page](https://propfirmdiscount.com/prop-firm/bullwaves/) |
 
-The latest recorded Christmas-tagged promotion is Forexive offering Christmas Offer Open, published on December 12, 2026. Offer ends: Limited time.
+The latest recorded Christmas-tagged promotion is FundingTraders offering Green Monday Window Five Bundle (code PFD), published on December 14, 2026. Offer ends: 2026-12-15.
 
 - Event: Christmas
-- Christmas deals in this dataset: 58
-- Firms represented: 27
-- Deals published in 2026: 8
-- Firms with a code in the 2026 season: 7
-- Newest deal: 2026-12-12
+- Christmas deals in this dataset: 65
+- Firms represented: 29
+- Deals published in 2026: 15
+- Firms with a code in the 2026 season: 13
+- Newest deal: 2026-12-14
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 160 (58 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 170 (65 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -36,34 +39,41 @@ This repository includes Christmas-tagged deals from firms with a verified stand
 
 **What is the newest Christmas prop firm deal?**
 
-**Christmas Offer Open** from Forexive — published 2026-12-12. Offer: 20% off. Offer ends: Limited time.
+**Green Monday Window Five Bundle (code PFD)** from FundingTraders — published 2026-12-14. Offer: 50% off. Offer ends: 2026-12-15.
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 27 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD at Phidias Propfirm. The code is separate from the Christmas offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 29 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD at Phidias Propfirm. The code is separate from the Christmas offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 20% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
+The newest deal is 50% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
 
 ---
 
 ## Christmas Prop Firm Deal History
 
-Total deals tracked: **58**
+Total deals tracked: **65**
 
-### 2026 Christmas Deals (8 deals)
+### 2026 Christmas Deals (15 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | FundingTraders | FundingTraders: Green Monday Window Five Bundle (code PFD) | 50% off | 2026-12-15 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-green-monday-50-off-add-ons/) |
+| 2026-12-14 | Goat Funded Trader | Goat Funded Trader: Christmas 50% Off Evaluation Challenges (code CSV) | 50% off | 2026-12-27 | Christmas | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-christmas-50-off-challenges/) |
+| 2026-12-14 | TX3 Funding | TX3 Funding: TX3mas Day 1 Spotlight | 35% off | 2026-12-25 | Christmas | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-12-days-tx3mas-35-off-day-1/) |
+| 2026-12-14 | Funding Your Trades | Funding Your Trades: Pro Prime Trio At Christmas Pricing | 50% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-pro-prime-trio-396/) |
+| 2026-12-14 | Trade The Pool | Trade The Pool: Christmas Buying Power Upgrade | N/A | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/trade-the-pool/trade-the-pool-christmas-buying-power-upgrade/) |
+| 2026-12-14 | Instant Funding | Instant Funding: Double PlusPoints, Festive Offer No. 12 | N/A | 2026-12-15 04:00 | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/) |
+| 2026-12-14 | ThinkCapital | ThinkCapital: Christmas 30% Off, Free on Payout (code PFD) | 30% off | 2026-12-30 | Christmas | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/) |
 | 2026-12-12 | Forexive | Forexive: Christmas Offer Open | 20% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/) |
-| 2026-12-12 | Instant Funding | Instant Funding: Festive Offer No. 10 | 35% off | 2026-12-13 | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) |
+| 2026-12-12 | Instant Funding | Instant Funding: Festive Offer No. 10 | 35% off | 2026-12-13 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) |
 | 2026-12-11 | Phidias Propfirm | Phidias Propfirm: Snowball Pricing, Pay Once (code PFD) | 80% off | 2026-12-23 17:00 | Christmas | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/) |
 | 2026-12-11 | Instant Funding | Instant Funding: Festive Offer 09: Split Add-On Free | 30% off | 2026-12-12 04:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/) |
 | 2026-12-10 | FXIFY | FXIFY: 30% Off Programs This Christmas | 30% off | 2026-12-27 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) |
 | 2026-12-09 | Top One Futures | Top One Futures: Buy 5 Ignite Accounts, Get 1 Free (code PFD) | 50% off | 2026-12-11 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/) |
 | 2026-12-07 | Finotive Funding | Finotive Funding: 65% Off Every Account Type This Christmas | 65% off | 2026-12-23 17:59 | Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/) |
-| 2026-12-01 | Bullwaves Prime | Bullwaves Prime: 30% Off All Accounts in the Christmas Sale | 30% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) |
+| 2026-12-01 | Bullwaves Prime | Bullwaves Prime: 30% Off All Accounts in the Christmas Sale | 30% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) |
 
 ### 2025 Christmas Deals (48 deals)
 
