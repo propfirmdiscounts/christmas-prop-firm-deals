@@ -1,5 +1,65 @@
 [
   {
+    "deal_id": 13879,
+    "prop_firm": "Finotive Futures",
+    "prop_firm_slug": "finotive-futures",
+    "title": "Flex Evaluation Entry At 70% Off",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Flex, Instant And One Step Accounts"
+    ],
+    "discount_value": "70%",
+    "standing_code": "PFDC1",
+    "standing_discount": "25%",
+    "date_published": "2026-12-16",
+    "date_exp": "2027-01-01",
+    "post_url": "https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-flex-70-off-christmas-launch/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/finotive-futures/",
+    "last_verified": "2026-12-16",
+    "activation_link": "https://propfirmdiscount.com/go/finotivefutures"
+  },
+  {
+    "deal_id": 13875,
+    "prop_firm": "AquaFunded",
+    "prop_firm_slug": "aquafunded",
+    "title": "$2.5K Instant Account Entry For $10",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "$2,500 Instant Account"
+    ],
+    "discount_value": "Only $10",
+    "standing_code": "PFD",
+    "standing_discount": "30%",
+    "date_published": "2026-12-16",
+    "date_exp": "2026-12-17",
+    "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/aquafunded/",
+    "last_verified": "2026-12-16",
+    "activation_link": "https://propfirmdiscount.com/go/aquafunded"
+  },
+  {
+    "deal_id": 13873,
+    "prop_firm": "Instant Funding",
+    "prop_firm_slug": "instant-funding",
+    "title": "PNPL Activation Entry At 20% Off",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Pnpl Step 2 Activation Fees, $5K To $100K, After Purchasing And Passing Step 1"
+    ],
+    "discount_value": "20%",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "date_published": "2026-12-16",
+    "date_exp": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/instant-funding/",
+    "last_verified": "2026-12-16",
+    "activation_link": "https://propfirmdiscount.com/go/instantfunding"
+  },
+  {
     "deal_id": 13867,
     "prop_firm": "AquaFunded",
     "prop_firm_slug": "aquafunded",
@@ -169,7 +229,7 @@
     "scope": [
       "$50K And $100K Accounts"
     ],
-    "discount_value": null,
+    "discount_value": "Same Price",
     "standing_code": "WWS4GW",
     "standing_discount": "10%",
     "date_published": "2026-12-14",
@@ -189,7 +249,7 @@
     "scope": [
       "All Orders"
     ],
-    "discount_value": null,
+    "discount_value": "doubles PlusPoints",
     "standing_code": "PFD",
     "standing_discount": "20%",
     "date_published": "2026-12-14",
