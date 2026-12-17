@@ -1,5 +1,105 @@
 [
   {
+    "deal_id": 13904,
+    "prop_firm": "Funded Trading Plus",
+    "prop_firm_slug": "funded-trading-plus",
+    "title": "40% Off All Accounts This Christmas",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "All Accounts Except Pass Now, Pay Later, Instant Funding And Challenge Programmes"
+    ],
+    "discount_value": "40%",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "date_published": "2026-12-17",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-trading-plus/",
+    "last_verified": "2026-12-17",
+    "activation_link": "https://propfirmdiscount.com/go/fundedtradingplus"
+  },
+  {
+    "deal_id": 13901,
+    "prop_firm": "Crypto Fund Trader",
+    "prop_firm_slug": "crypto-fund-trader",
+    "title": "20% Off All Accounts Plus Roulette Spin",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "All Accounts, Christmas Roulette, Spin Tomorrow Per Account"
+    ],
+    "discount_value": "20%",
+    "standing_code": "platinum5",
+    "standing_discount": "5%",
+    "date_published": "2026-12-17",
+    "date_exp": "2026-12-17",
+    "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/crypto-fund-trader/",
+    "last_verified": "2026-12-17",
+    "activation_link": "https://propfirmdiscount.com/go/cryptofundtrader"
+  },
+  {
+    "deal_id": 13891,
+    "prop_firm": "Instant Funding",
+    "prop_firm_slug": "instant-funding",
+    "title": "40% Off Eligible Programmes Festive",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "All Programmes Except Pnpl And Evolve"
+    ],
+    "discount_value": "40%",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "date_published": "2026-12-17",
+    "date_exp": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/instant-funding/",
+    "last_verified": "2026-12-17",
+    "activation_link": "https://propfirmdiscount.com/go/instantfunding"
+  },
+  {
+    "deal_id": 13889,
+    "prop_firm": "Blue Guardian",
+    "prop_firm_slug": "blue-guardian",
+    "title": "45% Off Zero 5-Pack Bundle (code PFD)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Zero Eod, $50K Accounts, 5-Account Bundle, Christmas Day 4"
+    ],
+    "discount_value": "45%",
+    "standing_code": "PFD",
+    "standing_discount": "45%",
+    "date_published": "2026-12-17",
+    "date_exp": "2026-12-17",
+    "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
+    "last_verified": "2026-12-17",
+    "activation_link": "https://propfirmdiscount.com/go/blueguardian"
+  },
+  {
+    "deal_id": 13885,
+    "prop_firm": "Funded Hero Futures",
+    "prop_firm_slug": "funded-hero-futures",
+    "title": "70% Off Hero X Futures Accounts (code PFD)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Futures, Hero X, 1-Step Evaluation"
+    ],
+    "discount_value": "70%",
+    "standing_code": "PFD",
+    "standing_discount": "70%",
+    "date_published": "2026-12-17",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-hero-futures/",
+    "last_verified": "2026-12-17",
+    "activation_link": "https://propfirmdiscount.com/go/fundedherofutures"
+  },
+  {
     "deal_id": 13879,
     "prop_firm": "Finotive Futures",
     "prop_firm_slug": "finotive-futures",
@@ -651,7 +751,7 @@
     ],
     "discount_value": "40%",
     "standing_code": "PFDC",
-    "standing_discount": "20%",
+    "standing_discount": "10%",
     "date_published": "2025-12-22",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/fundednext-futures/fundednext-futures-christmas-100k-legacy-offer/",
@@ -731,7 +831,7 @@
     ],
     "discount_value": "Buy 1 Get 1",
     "standing_code": "PFDC",
-    "standing_discount": "20%",
+    "standing_discount": "10%",
     "date_published": "2025-12-21",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-bogo-stellar/",
@@ -891,7 +991,7 @@
     ],
     "discount_value": "50%",
     "standing_code": "PFD",
-    "standing_discount": "25%",
+    "standing_discount": "45%",
     "date_published": "2025-12-16",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-offer-50-percent-off/",
