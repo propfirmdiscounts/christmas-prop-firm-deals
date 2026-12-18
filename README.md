@@ -1,6 +1,6 @@
 # Christmas Prop Firm Deals & Discount Codes (2026)
 
-Explore Christmas prop firm deals and discount codes from 33 proprietary trading firms, with 77 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore Christmas prop firm deals and discount codes from 33 proprietary trading firms, with 78 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
 As of December 2026, the biggest verified Christmas discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero Futures, 55% OFF with code CSV at Goat Funded Trader, 50% OFF with code PFD at FundingTraders, and 50% OFF with code PFD at Top One Futures.
 
@@ -19,16 +19,16 @@ As of December 2026, the biggest verified Christmas discount codes in the 2026 s
 | 9 | AquaFunded | PFD | 35% | $2.5K Instant Account Entry For $10 | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-2-5k-instant-account-10-flash-sale/) | 2026-12-17 (ended) | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
 | 10 | Forexive | WHCTXQHRIG | 30% | Christmas Offer Open | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-christmas-20-off-all-challenges/) | Limited time | [Forexive Page](https://propfirmdiscount.com/prop-firm/forexive/) |
 
-The latest recorded Christmas-tagged promotion is Funded Trading Plus offering 40% Off All Accounts This Christmas, published on December 17, 2026. Offer ends: Limited time.
+The latest recorded Christmas-tagged promotion is For Traders offering $6K Challenge Only $9.99 Christmas, published on December 18, 2026. Offer ends: Limited time.
 
 - Event: Christmas
-- Christmas deals in this dataset: 77
+- Christmas deals in this dataset: 78
 - Firms represented: 33
-- Deals published in 2026: 27
-- Firms with a code in the 2026 season: 21
-- Newest deal: 2026-12-17
+- Deals published in 2026: 28
+- Firms with a code in the 2026 season: 22
+- Newest deal: 2026-12-18
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 196 (77 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 198 (78 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -39,7 +39,7 @@ This repository includes Christmas-tagged deals from firms with a verified stand
 
 **What is the newest Christmas prop firm deal?**
 
-**40% Off All Accounts This Christmas** from Funded Trading Plus — published 2026-12-17. Offer: 40% off. Offer ends: Limited time.
+**$6K Challenge Only $9.99 Christmas** from For Traders — published 2026-12-18. Offer: Only $9.99. Offer ends: Limited time.
 
 **Do these firms have discount codes?**
 
@@ -47,18 +47,19 @@ Yes. Every one of the 33 firms listed here carries a verified discount code that
 
 **How much is off?**
 
-The newest deal is 40% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
+The newest deal is Only $9.99. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
 
 ---
 
 ## Christmas Prop Firm Deal History
 
-Total deals tracked: **77**
+Total deals tracked: **78**
 
-### 2026 Christmas Deals (27 deals)
+### 2026 Christmas Deals (28 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | For Traders | For Traders: $6K Challenge Only $9.99 Christmas | Only $9.99 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-6k-challenge-9-99/) |
 | 2026-12-17 | Funded Trading Plus | Funded Trading Plus: 40% Off All Accounts This Christmas | 40% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/) |
 | 2026-12-17 | Crypto Fund Trader | Crypto Fund Trader: 20% Off All Accounts Plus Roulette Spin | 20% off | 2026-12-17 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-20-off-christmas-roulette/) |
 | 2026-12-17 | Instant Funding | Instant Funding: 40% Off Eligible Programmes Festive | 40% off | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/) |
