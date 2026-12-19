@@ -28,7 +28,7 @@ The latest recorded Christmas-tagged promotion is For Traders offering $6K Chall
 - Firms with a code in the 2026 season: 22
 - Newest deal: 2026-12-18
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 198 (78 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 199 (78 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
