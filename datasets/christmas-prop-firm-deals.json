@@ -1,5 +1,65 @@
 [
   {
+    "deal_id": 13930,
+    "prop_firm": "Blue Guardian",
+    "prop_firm_slug": "blue-guardian",
+    "title": "Direct 50K Christmas 45% Off (code PFD)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Direct 50K Futures Account"
+    ],
+    "discount_value": "45%",
+    "standing_code": "PFD",
+    "standing_discount": "45%",
+    "date_published": "2026-12-19",
+    "date_exp": "2026-12-19",
+    "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-direct-50k-45-off-christmas-day-6/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
+    "last_verified": "2026-12-19",
+    "activation_link": "https://propfirmdiscount.com/go/blueguardian"
+  },
+  {
+    "deal_id": 13920,
+    "prop_firm": "E8 Markets",
+    "prop_firm_slug": "e8-funding",
+    "title": "Up to 53% Off Christmas Prices (code PFDC)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Perpetual One And Pro, Forex One And Pro And E8 Classic Accounts"
+    ],
+    "discount_value": "53%",
+    "standing_code": "PFDC",
+    "standing_discount": "53%",
+    "date_published": "2026-12-19",
+    "date_exp": "2026-12-31",
+    "post_url": "https://propfirmdiscount.com/deals/e8-funding/e8-markets-christmas-prices-up-to-53-off/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/e8-funding/",
+    "last_verified": "2026-12-19",
+    "activation_link": "https://propfirmdiscount.com/go/e8funding"
+  },
+  {
+    "deal_id": 13918,
+    "prop_firm": "FundingTraders",
+    "prop_firm_slug": "fundingtraders",
+    "title": "$5K Instant Funded Only $25 (code PFD)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "$5K Instant Funded Account, No Evaluation"
+    ],
+    "discount_value": "Only $25",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-12-19",
+    "date_exp": "2026-12-31",
+    "post_url": "https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundingtraders/",
+    "last_verified": "2026-12-19",
+    "activation_link": "https://propfirmdiscount.com/go/fundingtraders"
+  },
+  {
     "deal_id": 13912,
     "prop_firm": "For Traders",
     "prop_firm_slug": "fortraders",
@@ -91,7 +151,7 @@
     ],
     "discount_value": "45%",
     "standing_code": "PFD",
-    "standing_discount": "25%",
+    "standing_discount": "45%",
     "date_published": "2026-12-17",
     "date_exp": "2026-12-17 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/",
@@ -1011,7 +1071,7 @@
     ],
     "discount_value": "50%",
     "standing_code": "PFD",
-    "standing_discount": "25%",
+    "standing_discount": "45%",
     "date_published": "2025-12-16",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-offer-50-percent-off/",
