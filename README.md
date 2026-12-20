@@ -1,6 +1,6 @@
 # Christmas Prop Firm Deals & Discount Codes (2026)
 
-Explore Christmas prop firm deals and discount codes from 34 proprietary trading firms, with 83 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore Christmas prop firm deals and discount codes from 35 proprietary trading firms, with 85 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
 As of December 2026, the biggest verified Christmas discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero Futures, 55% OFF with code CSV at Goat Funded Trader, 53% OFF with code PFDC at E8 Markets, and 50% OFF with code PFD at Blue Guardian.
 
@@ -19,16 +19,16 @@ As of December 2026, the biggest verified Christmas discount codes in the 2026 s
 | 9 | ThinkCapital | PFD | 30% | Christmas 30% Off, Free on Payout (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/) | 2026-12-30 | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
 | 10 | Top One Futures | PFD | 50% | Buy 5 Ignite Accounts, Get 1 Free (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-buy-5-ignite-get-1-free-promo-2/) | 2026-12-11 (ended) | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
 
-The latest recorded Christmas-tagged promotion is Blue Guardian offering Elite 100K 50% Off Christmas Flash (code PFD), published on December 20, 2026. Offer ends: 2026-12-20.
+The latest recorded Christmas-tagged promotion is The5ers offering Christmas Sale: $50K Winter Plan 20% Off, published on December 20, 2026. Offer ends: Limited time.
 
 - Event: Christmas
-- Christmas deals in this dataset: 83
-- Firms represented: 34
-- Deals published in 2026: 33
-- Firms with a code in the 2026 season: 24
+- Christmas deals in this dataset: 85
+- Firms represented: 35
+- Deals published in 2026: 35
+- Firms with a code in the 2026 season: 25
 - Newest deal: 2026-12-20
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 212 (83 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 214 (85 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -39,26 +39,28 @@ This repository includes Christmas-tagged deals from firms with a verified stand
 
 **What is the newest Christmas prop firm deal?**
 
-**Elite 100K 50% Off Christmas Flash (code PFD)** from Blue Guardian — published 2026-12-20. Offer: 50% off. Offer ends: 2026-12-20.
+**Christmas Sale: $50K Winter Plan 20% Off** from The5ers — published 2026-12-20. Offer: 20% off. Offer ends: Limited time.
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 34 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD at Phidias Propfirm. The code is separate from the Christmas offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 35 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD at Phidias Propfirm. The code is separate from the Christmas offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 50% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
+The newest deal is 20% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
 
 ---
 
 ## Christmas Prop Firm Deal History
 
-Total deals tracked: **83**
+Total deals tracked: **85**
 
-### 2026 Christmas Deals (33 deals)
+### 2026 Christmas Deals (35 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | The5ers | The5ers: Christmas Sale: $50K Winter Plan 20% Off | 20% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/) |
+| 2026-12-20 | FundedNext | FundedNext: Christmas Miracle 2: 15% Off Challenge | 15% off | 2026-12-21 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) |
 | 2026-12-20 | Blue Guardian | Blue Guardian: Elite 100K 50% Off Christmas Flash (code PFD) | 50% off | 2026-12-20 | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-elite-100k-50-off-christmas-day-7/) |
 | 2026-12-19 | FundedNext | FundedNext: Christmas Miracle 1: 15% Off All Plans | 15% off | 2026-12-20 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/) |
 | 2026-12-19 | Blue Guardian | Blue Guardian: Direct 50K Christmas 45% Off (code PFD) | 45% off | 2026-12-19 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-direct-50k-45-off-christmas-day-6/) |

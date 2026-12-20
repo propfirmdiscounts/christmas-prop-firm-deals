@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": 13959,
+    "prop_firm": "The5ers",
+    "prop_firm_slug": "the5ers",
+    "title": "Christmas Sale: $50K Winter Plan 20% Off",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "$50K Winter Plan, Christmas Sale, Reward Bundle"
+    ],
+    "discount_value": "20%",
+    "standing_code": "NKY03MTJGM",
+    "standing_discount": "5%",
+    "date_published": "2026-12-20",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/the5ers/",
+    "last_verified": "2026-12-20",
+    "activation_link": "https://propfirmdiscount.com/go/the5ers"
+  },
+  {
+    "deal_id": 13957,
+    "prop_firm": "FundedNext",
+    "prop_firm_slug": "fundednext",
+    "title": "Christmas Miracle 2: 15% Off Challenge",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Challenge Accounts, Christmas 7 Miracles, Miracle 2, Stellar 2-Step, Stellar 1-Step, Stellar Lite"
+    ],
+    "discount_value": "15%",
+    "standing_code": "PFDC",
+    "standing_discount": "7%",
+    "date_published": "2026-12-20",
+    "date_exp": "2026-12-21",
+    "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundednext/",
+    "last_verified": "2026-12-20",
+    "activation_link": "https://propfirmdiscount.com/go/fundednext"
+  },
+  {
     "deal_id": 13953,
     "prop_firm": "Blue Guardian",
     "prop_firm_slug": "blue-guardian",
