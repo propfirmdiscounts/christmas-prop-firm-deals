@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": 13953,
+    "prop_firm": "Blue Guardian",
+    "prop_firm_slug": "blue-guardian",
+    "title": "Elite 100K 50% Off Christmas Flash (code PFD)",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Elite 100K, Christmas Day 7, Flash Drop, Giveaway"
+    ],
+    "discount_value": "50%",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-12-20",
+    "date_exp": "2026-12-20",
+    "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-elite-100k-50-off-christmas-day-7/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
+    "last_verified": "2026-12-20",
+    "activation_link": "https://propfirmdiscount.com/go/blueguardian"
+  },
+  {
+    "deal_id": 13955,
+    "prop_firm": "FundedNext",
+    "prop_firm_slug": "fundednext",
+    "title": "Christmas Miracle 1: 15% Off All Plans",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "All Plans, Christmas 7 Miracles, Miracle 1, Usa Included"
+    ],
+    "discount_value": "15%",
+    "standing_code": "PFDC",
+    "standing_discount": "7%",
+    "date_published": "2026-12-19",
+    "date_exp": "2026-12-20",
+    "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundednext/",
+    "last_verified": "2026-12-19",
+    "activation_link": "https://propfirmdiscount.com/go/fundednext"
+  },
+  {
     "deal_id": 13930,
     "prop_firm": "Blue Guardian",
     "prop_firm_slug": "blue-guardian",
@@ -11,7 +51,7 @@
     ],
     "discount_value": "45%",
     "standing_code": "PFD",
-    "standing_discount": "25%",
+    "standing_discount": "50%",
     "date_published": "2026-12-19",
     "date_exp": "2026-12-19 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-direct-50k-45-off-christmas-day-6/",
@@ -22,7 +62,7 @@
   {
     "deal_id": 13920,
     "prop_firm": "E8 Markets",
-    "prop_firm_slug": "e8-funding",
+    "prop_firm_slug": "e8-markets",
     "title": "Up to 53% Off Christmas Prices (code PFDC)",
     "event": "Christmas",
     "offer_type": "coupon",
@@ -34,8 +74,8 @@
     "standing_discount": "53%",
     "date_published": "2026-12-19",
     "date_exp": "2026-12-31",
-    "post_url": "https://propfirmdiscount.com/deals/e8-funding/e8-markets-christmas-prices-up-to-53-off/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/e8-funding/",
+    "post_url": "https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/e8-markets/",
     "last_verified": "2026-12-19",
     "activation_link": "https://propfirmdiscount.com/go/e8funding"
   },
@@ -151,7 +191,7 @@
     ],
     "discount_value": "45%",
     "standing_code": "PFD",
-    "standing_discount": "25%",
+    "standing_discount": "50%",
     "date_published": "2026-12-17",
     "date_exp": "2026-12-17 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/",
@@ -1071,7 +1111,7 @@
     ],
     "discount_value": "50%",
     "standing_code": "PFD",
-    "standing_discount": "25%",
+    "standing_discount": "50%",
     "date_published": "2025-12-16",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-offer-50-percent-off/",
