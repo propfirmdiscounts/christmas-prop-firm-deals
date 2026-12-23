@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": 14041,
+    "prop_firm": "Funded Elite",
+    "prop_firm_slug": "funded-elite",
+    "title": "Christmas 35% Off Free Retry",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Free Retry 1-Step And 2-Step Accounts"
+    ],
+    "discount_value": "35%",
+    "standing_code": "AFF1864062",
+    "standing_discount": "10%",
+    "date_published": "2026-12-22",
+    "date_exp": "2026-12-23",
+    "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-elite/",
+    "last_verified": "2026-12-22",
+    "activation_link": "https://propfirmdiscount.com/go/fundedelite"
+  },
+  {
+    "deal_id": 14026,
+    "prop_firm": "Dominion Funding",
+    "prop_firm_slug": "dominion-funding",
+    "title": "Christmas 25% Off Instant, 1-Step, 2-Step",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "Instant, 1-Step And 2-Step, Tradehawk, Ctrader And Mt5"
+    ],
+    "discount_value": "25%",
+    "standing_code": "PFD5PC",
+    "standing_discount": "5%",
+    "date_published": "2026-12-22",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/dominion-funding/",
+    "last_verified": "2026-12-22",
+    "activation_link": "https://propfirmdiscount.com/go/dominionfunding"
+  },
+  {
     "deal_id": 14022,
     "prop_firm": "E8 Markets",
     "prop_firm_slug": "e8-markets",
@@ -33,7 +73,7 @@
     "standing_code": "PFD1",
     "standing_discount": "80%",
     "date_published": "2026-12-22",
-    "date_exp": "2026-12-22",
+    "date_exp": "2026-12-22 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/iq-capital/",
     "last_verified": "2026-12-22",
@@ -89,7 +129,7 @@
     "scope": [
       "All Cfd Challenges, Excluding Stellar Instant And Resets"
     ],
-    "discount_value": "200%",
+    "discount_value": "200% reward",
     "standing_code": "PFDC",
     "standing_discount": "15%",
     "date_published": "2026-12-22",
@@ -138,6 +178,46 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/bullrush/",
     "last_verified": "2026-12-22",
     "activation_link": "https://propfirmdiscount.com/go/bullrush"
+  },
+  {
+    "deal_id": 14047,
+    "prop_firm": "Top One Futures",
+    "prop_firm_slug": "top-one-futures",
+    "title": "Christmas Unlimited Resets From $39 (code PFD)",
+    "event": "Christmas",
+    "offer_type": "deal",
+    "scope": [
+      "Elite Access Evaluation"
+    ],
+    "discount_value": "Only $39",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-12-21",
+    "date_exp": "2026-12-31",
+    "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/top-one-futures/",
+    "last_verified": "2026-12-21",
+    "activation_link": "https://propfirmdiscount.com/go/toponefutures"
+  },
+  {
+    "deal_id": 14037,
+    "prop_firm": "Equity Edge",
+    "prop_firm_slug": "equity-edge",
+    "title": "Christmas 150K Instant for $109",
+    "event": "Christmas",
+    "offer_type": "deal",
+    "scope": [
+      "Instant Funded Bundle, 100K Plus 50K Accounts"
+    ],
+    "discount_value": "Only $109",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "date_published": "2026-12-21",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/equity-edge/",
+    "last_verified": "2026-12-21",
+    "activation_link": "https://propfirmdiscount.com/go/equityedge"
   },
   {
     "deal_id": 13983,
@@ -193,7 +273,7 @@
     "standing_code": "PFDC",
     "standing_discount": "15%",
     "date_published": "2026-12-21",
-    "date_exp": "2026-12-22",
+    "date_exp": "2026-12-22 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-miracle-3-buy-1-stellar-get-1-free/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundednext/",
     "last_verified": "2026-12-21",
@@ -593,7 +673,7 @@
     "standing_code": "PFD",
     "standing_discount": "35%",
     "date_published": "2026-12-15",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/aquafunded/aquafunded-christmas-35-off-every-account/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/aquafunded/",
     "last_verified": "2026-12-15",
