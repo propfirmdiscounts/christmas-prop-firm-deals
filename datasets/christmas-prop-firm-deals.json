@@ -33,7 +33,7 @@
     "standing_code": "PFD",
     "standing_discount": "20%",
     "date_published": "2026-12-23",
-    "date_exp": "2026-12-23",
+    "date_exp": "2026-12-23 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/equity-edge/equity-edge-day-11-giveaway-15-100k-accounts/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/equity-edge/",
     "last_verified": "2026-12-23",
@@ -73,7 +73,7 @@
     "standing_code": "PFD",
     "standing_discount": "40%",
     "date_published": "2026-12-23",
-    "date_exp": "2026-12-23",
+    "date_exp": "2026-12-23 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-bundle-2-elite-50k-free/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
     "last_verified": "2026-12-23",
@@ -93,7 +93,7 @@
     "standing_code": "PFD1",
     "standing_discount": "80%",
     "date_published": "2026-12-23",
-    "date_exp": "2026-12-23",
+    "date_exp": "2026-12-23 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/iq-capital/",
     "last_verified": "2026-12-23",
@@ -133,7 +133,7 @@
     "standing_code": "AFF1864062",
     "standing_discount": "10%",
     "date_published": "2026-12-22",
-    "date_exp": "2026-12-23",
+    "date_exp": "2026-12-23 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-elite/",
     "last_verified": "2026-12-22",
@@ -240,26 +240,6 @@
     "activation_link": "https://propfirmdiscount.com/go/fundingtraders"
   },
   {
-    "deal_id": 14012,
-    "prop_firm": "FundedNext",
-    "prop_firm_slug": "fundednext",
-    "title": "200% Passing Reward Christmas CFD",
-    "event": "Christmas",
-    "offer_type": "coupon",
-    "scope": [
-      "All Cfd Challenges, Excluding Stellar Instant And Resets"
-    ],
-    "discount_value": "200% reward",
-    "standing_code": "PFDC",
-    "standing_discount": "20%",
-    "date_published": "2026-12-22",
-    "date_exp": "2026-12-23",
-    "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundednext/",
-    "last_verified": "2026-12-22",
-    "activation_link": "https://propfirmdiscount.com/go/fundednext"
-  },
-  {
     "deal_id": 14009,
     "prop_firm": "Blue Guardian",
     "prop_firm_slug": "blue-guardian",
@@ -273,7 +253,7 @@
     "standing_code": "PFD",
     "standing_discount": "40%",
     "date_published": "2026-12-22",
-    "date_exp": "2026-12-23",
+    "date_exp": "2026-12-23 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
     "last_verified": "2026-12-22",
@@ -298,6 +278,26 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/bullrush/",
     "last_verified": "2026-12-22",
     "activation_link": "https://propfirmdiscount.com/go/bullrush"
+  },
+  {
+    "deal_id": 14174,
+    "prop_firm": "FXIFY",
+    "prop_firm_slug": "fxify",
+    "title": "Giveaway: 3 x $25K Challenge Accounts",
+    "event": "Christmas",
+    "offer_type": "deal",
+    "scope": [
+      "Instagram Exclusive Entry, Winners Announced 24 December 2026 At 9:00 Am Gmt"
+    ],
+    "discount_value": "3 x $25K",
+    "standing_code": "FXIFY2WRIVW",
+    "standing_discount": "10%",
+    "date_published": "2026-12-21",
+    "date_exp": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fxify/",
+    "last_verified": "2026-12-21",
+    "activation_link": "https://propfirmdiscount.com/go/fxify"
   },
   {
     "deal_id": 14047,
@@ -338,6 +338,26 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/equity-edge/",
     "last_verified": "2026-12-21",
     "activation_link": "https://propfirmdiscount.com/go/equityedge"
+  },
+  {
+    "deal_id": 14012,
+    "prop_firm": "FundedNext",
+    "prop_firm_slug": "fundednext",
+    "title": "200% Passing Reward Christmas CFD",
+    "event": "Christmas",
+    "offer_type": "coupon",
+    "scope": [
+      "All Cfd Challenges, Excluding Stellar Instant And Resets"
+    ],
+    "discount_value": "200% reward",
+    "standing_code": "PFDC",
+    "standing_discount": "20%",
+    "date_published": "2026-12-21",
+    "date_exp": "2026-12-23 (ended)",
+    "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundednext/",
+    "last_verified": "2026-12-21",
+    "activation_link": "https://propfirmdiscount.com/go/fundednext"
   },
   {
     "deal_id": 13983,
@@ -618,6 +638,46 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/fortraders/",
     "last_verified": "2026-12-18",
     "activation_link": "https://propfirmdiscount.com/go/fortraders"
+  },
+  {
+    "deal_id": 14176,
+    "prop_firm": "ThinkCapital",
+    "prop_firm_slug": "thinkcapital",
+    "title": "12 Days Giveaway, $225K in Prizes (code PFD)",
+    "event": "Christmas",
+    "offer_type": "deal",
+    "scope": [
+      "New Traders Only, Free Account Creation 14-25 December 2026, Simulated Lightning, Nexus, Bolt Or Bolt Flex Accounts"
+    ],
+    "discount_value": "$225K in Prizes",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-12-17",
+    "date_exp": "2026-12-25",
+    "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "last_verified": "2026-12-17",
+    "activation_link": "https://propfirmdiscount.com/go/thinkcapital"
+  },
+  {
+    "deal_id": 14173,
+    "prop_firm": "Atlas Funded",
+    "prop_firm_slug": "atlas-funded",
+    "title": "Access Evaluation for $5",
+    "event": "Christmas",
+    "offer_type": "deal",
+    "scope": [
+      "Atlas Access Evaluation, No Consistency Rule In The Evaluation"
+    ],
+    "discount_value": "Only $5",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-12-17",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-access-evaluation-5/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/",
+    "last_verified": "2026-12-17",
+    "activation_link": "https://propfirmdiscount.com/go/atlasfunded"
   },
   {
     "deal_id": 13904,
@@ -1053,7 +1113,7 @@
     "standing_code": "PFD",
     "standing_discount": "80%",
     "date_published": "2026-12-11",
-    "date_exp": "2026-12-23 17:00",
+    "date_exp": "2026-12-23 17:00 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/phidias-propfirm/",
     "last_verified": "2026-12-11",
@@ -1133,7 +1193,7 @@
     "standing_code": "PFDC",
     "standing_discount": "65%",
     "date_published": "2026-12-07",
-    "date_exp": "2026-12-23 17:59",
+    "date_exp": "2026-12-23 17:59 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/finotive-funding/",
     "last_verified": "2026-12-07",
