@@ -28,7 +28,7 @@ The latest recorded Christmas-tagged promotion is Direct Funded Trader offering 
 - Firms with a code in the 2026 season: 33
 - Newest deal: 2026-12-26
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 338 (128 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 340 (128 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
