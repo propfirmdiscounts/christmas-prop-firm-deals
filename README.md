@@ -1,6 +1,6 @@
 # Christmas Prop Firm Deals & Discount Codes (2026)
 
-Explore Christmas prop firm deals and discount codes from 39 proprietary trading firms, with 127 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore Christmas prop firm deals and discount codes from 40 proprietary trading firms, with 128 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
 As of December 2026, the biggest verified Christmas discount codes in the 2026 season are 80% OFF with code PFD1 at IQ Capital, 80% OFF with code PFD at Phidias Propfirm, 75% OFF with code PFD at FundingTraders, 70% OFF with code PFD at Funded Hero Futures, and 55% OFF with code CSV at Goat Funded Trader.
 
@@ -16,19 +16,19 @@ As of December 2026, the biggest verified Christmas discount codes in the 2026 s
 | 6 | Goat Funded Trader | CSV | 55% | 55% Off Instant Accounts for Christmas (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-55-off-instant-accounts-christmas/) | 2026-12-27 | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
 | 7 | E8 Markets | PFDC | 53% | Christmas Drops 5,000 Free Challenges (code PFDC) | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/) | 2026-12-31 | [E8 Markets Page](https://propfirmdiscount.com/prop-firm/e8-markets/) |
 | 8 | Atlas Funded | PFD | 50% | Access Evaluation for $5 | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-access-evaluation-5/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
-| 9 | ThinkCapital | PFD | 50% | 12 Days Giveaway, $225K in Prizes (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) | 2026-12-25 (ended) | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
-| 10 | Top One Futures | PFD | 50% | Christmas Unlimited Resets From $39 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/) | 2026-12-31 | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
+| 9 | Direct Funded Trader | PFD | 50% | $100K Account for $99 This Christmas Drop | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/) | Limited time | [Direct Funded Trader Page](https://propfirmdiscount.com/prop-firm/direct-funded-trader/) |
+| 10 | ThinkCapital | PFD | 50% | 12 Days Giveaway, $225K in Prizes (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) | 2026-12-25 (ended) | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
 
-The latest recorded Christmas-tagged promotion is WeMasterTrade offering Santa's Secret, 33% Off Accounts, published on December 25, 2026. The offer has since ended.
+The latest recorded Christmas-tagged promotion is Direct Funded Trader offering $100K Account for $99 This Christmas Drop, published on December 26, 2026. Offer ends: Limited time.
 
 - Event: Christmas
-- Christmas deals in this dataset: 127
-- Firms represented: 39
-- Deals published in 2026: 77
-- Firms with a code in the 2026 season: 32
-- Newest deal: 2026-12-25
+- Christmas deals in this dataset: 128
+- Firms represented: 40
+- Deals published in 2026: 78
+- Firms with a code in the 2026 season: 33
+- Newest deal: 2026-12-26
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 335 (127 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 338 (128 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -39,26 +39,27 @@ This repository includes Christmas-tagged deals from firms with a verified stand
 
 **What is the newest Christmas prop firm deal?**
 
-**Santa's Secret, 33% Off Accounts** from WeMasterTrade — published 2026-12-25. Offer: 33% off. Offer has ended.
+**$100K Account for $99 This Christmas Drop** from Direct Funded Trader — published 2026-12-26. Offer: Only $99. Offer ends: Limited time.
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 39 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD1 at IQ Capital. The code is separate from the Christmas offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 40 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD1 at IQ Capital. The code is separate from the Christmas offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 33% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
+The newest deal is Only $99. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
 
 ---
 
 ## Christmas Prop Firm Deal History
 
-Total deals tracked: **127**
+Total deals tracked: **128**
 
-### 2026 Christmas Deals (77 deals)
+### 2026 Christmas Deals (78 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Direct Funded Trader | Direct Funded Trader: $100K Account for $99 This Christmas Drop | Only $99 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/) |
 | 2026-12-25 | WeMasterTrade | WeMasterTrade: Santa's Secret, 33% Off Accounts | 33% off | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/) |
 | 2026-12-25 | CoinProp | CoinProp: Christmas, 35% Off Signature | 35% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/coinprop/coinprop-christmas-35-off-signature-20-off-booster/) |
 | 2026-12-25 | Funding Your Trades | Funding Your Trades: Christmas Flash, 60% Off Plus 3 Accounts | 60% off | 2026-12-26 | Christmas | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-christmas-60-off-buy-1-get-3/) |
