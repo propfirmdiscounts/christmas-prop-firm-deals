@@ -3,7 +3,7 @@
 This dataset tracks every Christmas deal published on PropFirmDiscount.com by a
 prop firm carrying a verified discount code.
 
-Deals tracked: 128 across 40 firms. Newest deal: 2026-12-26.
+Deals tracked: 131 across 40 firms. Newest deal: 2026-12-27.
 Every deal row carries that firm's discount code, which works any time.
 
 Event page: https://propfirmdiscount.com/tag/christmas/
