@@ -28,7 +28,7 @@ The latest recorded Christmas-tagged promotion is Funded Elite offering Christma
 - Firms with a code in the 2026 season: 33
 - Newest deal: 2026-12-27
 - GitHub repository: [Christmas Deals Repository](https://github.com/propfirmdiscounts/christmas-prop-firm-deals)
-- All Christmas-tagged deals on the main site: 347 (131 of them from firms with a verified code, listed below)
+- All Christmas-tagged deals on the main site: 349 (131 of them from firms with a verified code, listed below)
 - Event page: [Christmas Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/christmas/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -86,7 +86,7 @@ Total deals tracked: **131**
 | 2026-12-23 | IQ Capital | IQ Capital: Advent Dec 23 80% Off, 4th Free (code PFD1) | 80% off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/) |
 | 2026-12-22 | IQ Capital | IQ Capital: Giveaway 3 x $100,000 Accounts (code PFD1) | 3 x $100,000 Accounts | 2026-12-28 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-giveaway-3-100k-accounts/) |
 | 2026-12-22 | Funded Elite | Funded Elite: Christmas 35% Off Free Retry | 35% off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/) |
-| 2026-12-22 | Dominion Funding | Dominion Funding: Christmas 25% Off Instant, 1-Step, 2-Step | 25% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/) |
+| 2026-12-22 | Dominion Funding | Dominion Funding: Christmas 25% Off Instant, 1-Step, 2-Step | 25% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/) |
 | 2026-12-22 | E8 Markets | E8 Markets: Christmas Drops 5,000 Free Challenges (code PFDC) | 5,000 Free Challenges | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/) |
 | 2026-12-22 | IQ Capital | IQ Capital: Christmas 80% Off, Third Instant Free (code PFD1) | 80% off | 2026-12-22 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/) |
 | 2026-12-22 | Bullwaves Prime | Bullwaves Prime: Christmas Day 10 40% Off Entry | 40% off | 2026-12-23 08:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/) |
