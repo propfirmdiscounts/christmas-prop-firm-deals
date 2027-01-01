@@ -1,25 +1,27 @@
-# Christmas Prop Firm Deals & Discount Codes (2026)
+# Christmas Prop Firm Deals & Discount Codes (2027)
 
 Explore Christmas prop firm deals and discount codes from 40 proprietary trading firms, with 131 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of December 2026, the biggest verified Christmas discount codes in the 2026 season are 80% OFF with code PFD1 at IQ Capital, 80% OFF with code PFD at Phidias Propfirm, 75% OFF with code PFD at FundingTraders, 70% OFF with code PFD at Funded Hero Futures, and 55% OFF with code CSV at Goat Funded Trader.
+As of January 2027, the biggest verified Christmas discount codes in the 2026 season are 80% OFF with code PFD1 at IQ Capital, 80% OFF with code PFD at Phidias Propfirm, 75% OFF with code PFD at FundingTraders, 70% OFF with code PFD at Funded Hero Futures, and 55% OFF with code CSV at Goat Funded Trader.
+
+**The Christmas 2027 season is coming soon.** The last season that ran was 2026: 81 deals from 33 firms, published 2026-12-01 to 2026-12-27. Discount codes are not seasonal — every one below works today — and new 2027 Christmas deals appear here as they are published, so check back for the lineup.
 
 ## Prop Firms with the Highest Christmas Discounts 2026
 
 | # | Prop firm | Exclusive code | Code discount (Standing) | Latest Christmas deal | Deal link | Expires | Firm page |
 |---|---|---|---|---|---|---|---|
 | 1 | IQ Capital | PFD1 | 80% | Advent Dec 24, 80% Off, 4th Free (code PFD1) | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/) | 2026-12-24 (ended) | [IQ Capital Page](https://propfirmdiscount.com/prop-firm/iq-capital/) |
-| 2 | Phidias Propfirm | PFD | 80% | Christmas Up to 80% Off, 25K Express to Live $69 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/) | 2026-12-31 | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
-| 3 | FundingTraders | PFD | 75% | Grand Finale, 75% Off Every Size (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/) | Limited time | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
-| 4 | Funded Hero Futures | PFD | 70% | 70% Off Hero X Futures Accounts (code PFD) | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/) | Ended | [Funded Hero Futures Page](https://propfirmdiscount.com/prop-firm/funded-hero-futures/) |
-| 5 | Finotive Funding | PFDC | 65% | Christmas 65% Off Every Account | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-65-off-every-account/) | 2027-01-01 | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
-| 6 | E8 Markets | PFDC | 53% | Christmas Drops 5,000 Free Challenges (code PFDC) | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/) | 2026-12-31 | [E8 Markets Page](https://propfirmdiscount.com/prop-firm/e8-markets/) |
-| 7 | Atlas Funded | PFD | 50% | Access Evaluation for $5 | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-access-evaluation-5/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
-| 8 | Direct Funded Trader | PFD | 50% | $100K Account for $99 This Christmas Drop | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/) | Limited time | [Direct Funded Trader Page](https://propfirmdiscount.com/prop-firm/direct-funded-trader/) |
+| 2 | Phidias Propfirm | PFD | 80% | Christmas Up to 80% Off, 25K Express to Live $69 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/) | 2026-12-31 (ended) | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
+| 3 | Funded Hero Futures | PFD | 70% | 70% Off Hero X Futures Accounts (code PFD) | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/) | Ended | [Funded Hero Futures Page](https://propfirmdiscount.com/prop-firm/funded-hero-futures/) |
+| 4 | Finotive Funding | PFDC | 65% | Christmas 65% Off Every Account | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-65-off-every-account/) | 2027-01-01 | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
+| 5 | E8 Markets | PFDC | 53% | Christmas Drops 5,000 Free Challenges (code PFDC) | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/) | 2026-12-31 (ended) | [E8 Markets Page](https://propfirmdiscount.com/prop-firm/e8-markets/) |
+| 6 | Atlas Funded | PFD | 50% | Access Evaluation for $5 | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-access-evaluation-5/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
+| 7 | Direct Funded Trader | PFD | 50% | $100K Account for $99 This Christmas Drop | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/) | Limited time | [Direct Funded Trader Page](https://propfirmdiscount.com/prop-firm/direct-funded-trader/) |
+| 8 | FundingTraders | PFD | 75% | Grand Finale, 75% Off Every Size (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
 | 9 | ThinkCapital | PFD | 50% | 12 Days Giveaway, $225K in Prizes (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) | 2026-12-25 (ended) | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
-| 10 | Top One Futures | PFD | 50% | Christmas Unlimited Resets From $39 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/) | 2026-12-31 | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
+| 10 | Top One Futures | PFD | 50% | Christmas Unlimited Resets From $39 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/) | 2026-12-31 (ended) | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
 
-The latest recorded Christmas-tagged promotion is Funded Elite offering Christmas $1 Flash Challenge Entry, Activation Later, published on December 27, 2026. Offer ends: 2026-12-31.
+The latest recorded Christmas-tagged promotion is Funded Elite offering Christmas $1 Flash Challenge Entry, Activation Later, published on December 27, 2026. The offer has since ended.
 
 - Event: Christmas
 - Christmas deals in this dataset: 131
@@ -39,7 +41,7 @@ This repository includes Christmas-tagged deals from firms with a verified stand
 
 **What is the newest Christmas prop firm deal?**
 
-**Christmas $1 Flash Challenge Entry, Activation Later** from Funded Elite — published 2026-12-27. Offer: Only $1. Offer ends: 2026-12-31.
+**Christmas $1 Flash Challenge Entry, Activation Later** from Funded Elite — published 2026-12-27. Offer: Only $1. Offer has ended.
 
 **Do these firms have discount codes?**
 
@@ -59,7 +61,7 @@ Total deals tracked: **131**
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
-| 2026-12-27 | Funded Elite | Funded Elite: Christmas $1 Flash Challenge Entry, Activation Later | Only $1 | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/) |
+| 2026-12-27 | Funded Elite | Funded Elite: Christmas $1 Flash Challenge Entry, Activation Later | Only $1 | 2026-12-31 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/) |
 | 2026-12-27 | Funded Elite | Funded Elite: 40% Off Free Retry Christmas Accounts | 40% off | 2026-12-30 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/) |
 | 2026-12-27 | Funded Elite | Funded Elite: 60% Off New Instant Account Christmas | 60% off | 2026-12-30 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/) |
 | 2026-12-26 | Direct Funded Trader | Direct Funded Trader: $100K Account for $99 This Christmas Drop | Only $99 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/) |
@@ -71,11 +73,11 @@ Total deals tracked: **131**
 | 2026-12-24 | Equity Edge | Equity Edge: $300K Instant Account for $299 at Christmas | Only $299 | 2026-12-25 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-300k-instant-299-christmas/) |
 | 2026-12-24 | Equity Edge | Equity Edge: $200K Instant Account for $179 at Christmas | Only $179 | 2026-12-25 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-200k-instant-179-christmas/) |
 | 2026-12-24 | Equity Edge | Equity Edge: $100K Instant Account for $65 at Christmas | Only $65 | 2026-12-25 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-100k-instant-65-christmas/) |
-| 2026-12-24 | Equity Edge | Equity Edge: Christmas Account Saving at 50% Off With Free Instant | 50% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-50-off-free-instant/) |
-| 2026-12-24 | Phidias Propfirm | Phidias Propfirm: Christmas Up to 80% Off, 25K Express to Live $69 (code PFD) | 80% off | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/) |
+| 2026-12-24 | Equity Edge | Equity Edge: Christmas Account Saving at 50% Off With Free Instant | 50% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-50-off-free-instant/) |
+| 2026-12-24 | Phidias Propfirm | Phidias Propfirm: Christmas Up to 80% Off, 25K Express to Live $69 (code PFD) | 80% off | 2026-12-31 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/) |
 | 2026-12-24 | Bullwaves Prime | Bullwaves Prime: Christmas 70% Off Challenges From $25K to $400K | 70% off | 2026-12-25 08:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/) |
 | 2026-12-24 | FundedNext | FundedNext: Miracle 6, 20% Off New Customers | 20% off | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-miracle-6-20-off-new/) |
-| 2026-12-24 | FundingTraders | FundingTraders: Grand Finale, 75% Off Every Size (code PFD) | 75% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/) |
+| 2026-12-24 | FundingTraders | FundingTraders: Grand Finale, 75% Off Every Size (code PFD) | 75% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-grand-finale-75-off-every-size/) |
 | 2026-12-24 | Blue Guardian | Blue Guardian: Day 11 Elite 25K, 50% Off (code PFD) | 50% off | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-11-elite-25k-50-off/) |
 | 2026-12-24 | Finotive Funding | Finotive Funding: Christmas 65% Off Every Account | 65% off | 2027-01-01 | Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-65-off-every-account/) |
 | 2026-12-24 | IQ Capital | IQ Capital: Advent Dec 24, 80% Off, 4th Free (code PFD1) | 80% off | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/) |
@@ -87,14 +89,14 @@ Total deals tracked: **131**
 | 2026-12-22 | IQ Capital | IQ Capital: Giveaway 3 x $100,000 Accounts (code PFD1) | 3 x $100,000 Accounts | 2026-12-28 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-giveaway-3-100k-accounts/) |
 | 2026-12-22 | Funded Elite | Funded Elite: Christmas 35% Off Free Retry | 35% off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/) |
 | 2026-12-22 | Dominion Funding | Dominion Funding: Christmas 25% Off Instant, 1-Step, 2-Step | 25% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-christmas-25-off-instant-steps/) |
-| 2026-12-22 | E8 Markets | E8 Markets: Christmas Drops 5,000 Free Challenges (code PFDC) | 5,000 Free Challenges | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/) |
+| 2026-12-22 | E8 Markets | E8 Markets: Christmas Drops 5,000 Free Challenges (code PFDC) | 5,000 Free Challenges | 2026-12-31 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/) |
 | 2026-12-22 | IQ Capital | IQ Capital: Christmas 80% Off, Third Instant Free (code PFD1) | 80% off | 2026-12-22 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/) |
 | 2026-12-22 | Bullwaves Prime | Bullwaves Prime: Christmas Day 10 40% Off Entry | 40% off | 2026-12-23 08:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/) |
 | 2026-12-22 | FundingTraders | FundingTraders: Christmas 70% Off, Free Upgrades (code PFD) | 70% off | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-christmas-70-off-free-upgrades/) |
 | 2026-12-22 | Blue Guardian | Blue Guardian: 300K Reserve Christmas Day 9 (code PFD) | 300K Reserve | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/) |
 | 2026-12-22 | BullRush Prop | BullRush Prop: Christmas 70% Off $5K-$100K | 70% off | 2027-01-01 | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-christmas-70-off-prop-challenges/) |
 | 2026-12-21 | FXIFY | FXIFY: Giveaway: 3 x $25K Challenge Accounts | 3 x $25K | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/) |
-| 2026-12-21 | Top One Futures | Top One Futures: Christmas Unlimited Resets From $39 (code PFD) | Only $39 | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/) |
+| 2026-12-21 | Top One Futures | Top One Futures: Christmas Unlimited Resets From $39 (code PFD) | Only $39 | 2026-12-31 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-christmas-unlimited-resets-39/) |
 | 2026-12-21 | Equity Edge | Equity Edge: Christmas 150K Instant for $109 | Only $109 | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-christmas-150k-instant-bundle-109/) |
 | 2026-12-21 | FundedNext | FundedNext: 200% Passing Reward Christmas CFD | 200% reward | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-christmas-200-passing-reward-cfd/) |
 | 2026-12-21 | For Traders | For Traders: Christmas Challenges 25% Off | 25% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-25-off-challenges-second-free/) |
@@ -108,8 +110,8 @@ Total deals tracked: **131**
 | 2026-12-19 | FundedNext | FundedNext: Christmas Miracle 2: 15% Off Challenge | 15% off | 2026-12-21 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-challenge-christmas-miracle-2/) |
 | 2026-12-19 | FundedNext | FundedNext: Christmas Miracle 1: 15% Off All Plans | 15% off | 2026-12-20 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-15-off-all-plans-christmas-miracle/) |
 | 2026-12-19 | Blue Guardian | Blue Guardian: Direct 50K Christmas 45% Off (code PFD) | 45% off | 2026-12-19 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-direct-50k-45-off-christmas-day-6/) |
-| 2026-12-19 | E8 Markets | E8 Markets: Up to 53% Off Christmas Prices (code PFDC) | 53% off | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/) |
-| 2026-12-19 | FundingTraders | FundingTraders: $5K Instant Funded Only $25 (code PFD) | Only $25 | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/) |
+| 2026-12-19 | E8 Markets | E8 Markets: Up to 53% Off Christmas Prices (code PFDC) | 53% off | 2026-12-31 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/) |
+| 2026-12-19 | FundingTraders | FundingTraders: $5K Instant Funded Only $25 (code PFD) | Only $25 | 2026-12-31 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-5k-instant-funded-25-winter-day-09/) |
 | 2026-12-18 | For Traders | For Traders: $6K Challenge Only $9.99 Christmas | Only $9.99 | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-christmas-6k-challenge-9-99/) |
 | 2026-12-17 | ThinkCapital | ThinkCapital: 12 Days Giveaway, $225K in Prizes (code PFD) | $225K in Prizes | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) |
 | 2026-12-17 | Atlas Funded | Atlas Funded: Access Evaluation for $5 | Only $5 | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-access-evaluation-5/) |
